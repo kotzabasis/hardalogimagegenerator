@@ -1,0 +1,147 @@
+:root {
+  --hardal-navy: #141020;
+  --hardal-purple: #a082ff;
+  --hardal-green: #e1ff82;
+  --hardal-white: #ffffff;
+  --surface: #ffffff;
+  --surface-muted: #f8f7ff;
+  --border: #d9d2f0;
+  --hardal-ink: #141020;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--hardal-ink);
+  font-family: "Avenir Next", "Avenir", "Segoe UI", "Trebuchet MS", sans-serif;
+  background:
+    radial-gradient(circle at 90% -10%, rgba(160, 130, 255, 0.28) 0%, rgba(160, 130, 255, 0) 42%),
+    radial-gradient(circle at 8% 105%, rgba(225, 255, 130, 0.4) 0%, rgba(225, 255, 130, 0) 40%),
+    #f3f1fb;
+}
+
+a {
+  color: inherit;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.grid {
+  display: grid;
+  gap: 16px;
+}
+
+@media (min-width: 980px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: white;
+  font: inherit;
+}
+
+button,
+.button-link {
+  appearance: none;
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button.primary,
+.button-link.primary {
+  background: var(--hardal-green);
+  color: var(--hardal-navy);
+}
+
+button.secondary,
+.button-link.secondary {
+  background: var(--hardal-white);
+  color: var(--hardal-navy);
+  border: 1px solid var(--border);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.preview-wrap {
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  margin-top: 14px;
+}
+
+.preview-wrap img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  padding: 10px 6px;
+}
+
+.kicker {
+  color: #4d4271;
+  font-size: 13px;
+}
